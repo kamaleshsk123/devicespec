@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+message Device {
+  string Device_Name = 1;
+}
+
